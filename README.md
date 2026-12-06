@@ -35,23 +35,23 @@ The `Saved to` path is `$CLASSIFIER_CACHE/models/sms-spam-filter.json` when `CLA
 
 The live catalog is [`models.json`](models.json). The table below lists every model currently in that file.
 
-| Name | Type | Description | License | Dataset |
-|------|------|-------------|---------|---------|
-| `sms-spam-filter` | bayes | SMS spam detection trained on UCI SMS Spam Collection | CC BY 4.0 | [UCI SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) |
-| `imdb-sentiment` | bayes | Movie review sentiment analysis (positive/negative) | CC0 Public Domain | [dataset](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews) |
-| `bbc-news` | bayes | News article topic classification (5 categories) | Research use only | [dataset](http://mlg.ucd.ie/datasets/bbc.html) |
-| `language-detection` | bayes | Detect language of text (20 languages) | CC BY-SA 4.0 | [dataset](https://huggingface.co/datasets/papluca/language-identification) |
-| `imdb-sentiment-lr` | logistic_regression | Movie review sentiment using Logistic Regression | Research use only | [dataset](http://ai.stanford.edu/~amaas/data/sentiment/) |
-| `imdb-sentiment-lsi` | lsi | Movie review sentiment using LSI (semantic similarity) | Research use only | [dataset](http://ai.stanford.edu/~amaas/data/sentiment/) |
-| `imdb-sentiment-knn` | knn | Movie review sentiment using kNN (interpretable neighbors) | Research use only | [dataset](http://ai.stanford.edu/~amaas/data/sentiment/) |
-| `ag-news` | bayes | News topic classification (World, Sports, Business, Sci/Tech) | Academic use | [dataset](https://github.com/mhjabreel/CharCnn_Keras/tree/master/data/ag_news_csv) |
-| `emotion-detection` | bayes | Emotion classification (joy, love, sadness, anger, fear, surprise, neutral) | Apache 2.0 | [dataset](https://github.com/google-research/google-research/tree/master/goemotions) |
-| `toxic-comments` | bayes | Toxic/offensive content detection | MIT | [dataset](https://github.com/t-davidson/hate-speech-and-offensive-language) |
-| `sms-spam-filter-lr` | logistic_regression | SMS spam detection using Logistic Regression | CC BY 4.0 | [UCI SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) |
-| `bbc-news-lr` | logistic_regression | News topic classification using Logistic Regression | Research use only | [dataset](http://mlg.ucd.ie/datasets/bbc.html) |
-| `ag-news-lr` | logistic_regression | News topic classification using Logistic Regression | Academic use | [dataset](https://github.com/mhjabreel/CharCnn_Keras/tree/master/data/ag_news_csv) |
-| `emotion-detection-lr` | logistic_regression | Emotion classification using Logistic Regression | Apache 2.0 | [dataset](https://github.com/google-research/google-research/tree/master/goemotions) |
-| `toxic-comments-lr` | logistic_regression | Toxic/offensive content detection using Logistic Regression | MIT | [dataset](https://github.com/t-davidson/hate-speech-and-offensive-language) |
+| Name | Type | Description | License | Commercial use | Dataset |
+|------|------|-------------|---------|----------------|---------|
+| `sms-spam-filter` | bayes | SMS spam detection trained on UCI SMS Spam Collection | CC BY 4.0 | yes | [UCI SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) |
+| `imdb-sentiment` | bayes | Movie review sentiment analysis (positive/negative) | unverified | unverified | [dataset](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews) |
+| `bbc-news` | bayes | News article topic classification (5 categories) | Research use only | no | [dataset](http://mlg.ucd.ie/datasets/bbc.html) |
+| `language-detection` | bayes | Detect language of text (20 languages) | unverified | no | [dataset](https://huggingface.co/datasets/papluca/language-identification) |
+| `imdb-sentiment-lr` | logistic_regression | Movie review sentiment using Logistic Regression | Research use only | no | [dataset](http://ai.stanford.edu/~amaas/data/sentiment/) |
+| `imdb-sentiment-lsi` | lsi | Movie review sentiment using LSI (semantic similarity) | Research use only | no | [dataset](http://ai.stanford.edu/~amaas/data/sentiment/) |
+| `imdb-sentiment-knn` | knn | Movie review sentiment using kNN (interpretable neighbors) | Research use only | no | [dataset](http://ai.stanford.edu/~amaas/data/sentiment/) |
+| `ag-news` | bayes | News topic classification (World, Sports, Business, Sci/Tech) | Academic use | no | [dataset](https://github.com/mhjabreel/CharCnn_Keras/tree/master/data/ag_news_csv) |
+| `emotion-detection` | bayes | Emotion classification (joy, love, sadness, anger, fear, surprise, neutral) | Apache 2.0 | unverified | [dataset](https://github.com/google-research/google-research/tree/master/goemotions) |
+| `toxic-comments` | bayes | Toxic/offensive content detection | MIT | unverified | [dataset](https://github.com/t-davidson/hate-speech-and-offensive-language) |
+| `sms-spam-filter-lr` | logistic_regression | SMS spam detection using Logistic Regression | CC BY 4.0 | yes | [UCI SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) |
+| `bbc-news-lr` | logistic_regression | News topic classification using Logistic Regression | Research use only | no | [dataset](http://mlg.ucd.ie/datasets/bbc.html) |
+| `ag-news-lr` | logistic_regression | News topic classification using Logistic Regression | Academic use | no | [dataset](https://github.com/mhjabreel/CharCnn_Keras/tree/master/data/ag_news_csv) |
+| `emotion-detection-lr` | logistic_regression | Emotion classification using Logistic Regression | Apache 2.0 | unverified | [dataset](https://github.com/google-research/google-research/tree/master/goemotions) |
+| `toxic-comments-lr` | logistic_regression | Toxic/offensive content detection using Logistic Regression | MIT | unverified | [dataset](https://github.com/t-davidson/hate-speech-and-offensive-language) |
 
 ## Contributing a Model
 
@@ -95,7 +95,9 @@ Models are standard classifier JSON exports:
     "categories": ["cat1", "cat2"],
     "file": "models/my-model.json",
     "version": "1.0.0",
-    "author": "github-username"
+    "author": "github-username",
+    "license": "unverified",
+    "commercial_use": "unverified"
   }
 }
 ```
@@ -128,4 +130,4 @@ classifier pull @your-username/your-repo  # all models
 
 ## License
 
-Each model's license is listed in the table above and in [`models.json`](models.json). Models contributed here are licensed under MIT unless otherwise specified by the author.
+The MIT License in [`LICENSE`](LICENSE) covers this repository's own files only (README, `AGENTS.md`, `CHANGELOG.md`, and the `models.json` catalog structure). It does not cover any training data or model weights. Each model's training data and weights keep the `license` and `commercial_use` values listed for that model in the table above and in [`models.json`](models.json).
