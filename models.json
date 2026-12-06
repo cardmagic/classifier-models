@@ -11,7 +11,8 @@
       "size": "98KB",
       "training_samples": 5574,
       "dataset_url": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
-      "license": "CC BY 4.0"
+      "license": "CC BY 4.0",
+      "commercial_use": "yes"
     },
     "imdb-sentiment": {
       "description": "Movie review sentiment analysis (positive/negative)",
@@ -23,7 +24,8 @@
       "size": "2.1MB",
       "training_samples": 50000,
       "dataset_url": "https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews",
-      "license": "CC0 Public Domain"
+      "license": "unverified",
+      "commercial_use": "unverified"
     },
     "bbc-news": {
       "description": "News article topic classification (5 categories)",
@@ -35,7 +37,8 @@
       "size": "492KB",
       "training_samples": 2225,
       "dataset_url": "http://mlg.ucd.ie/datasets/bbc.html",
-      "license": "Research use only"
+      "license": "Research use only",
+      "commercial_use": "no"
     },
     "language-detection": {
       "description": "Detect language of text (20 languages)",
@@ -47,7 +50,8 @@
       "size": "4.2MB",
       "training_samples": 70000,
       "dataset_url": "https://huggingface.co/datasets/papluca/language-identification",
-      "license": "CC BY-SA 4.0"
+      "license": "unverified",
+      "commercial_use": "no"
     },
     "imdb-sentiment-lr": {
       "description": "Movie review sentiment using Logistic Regression",
@@ -59,7 +63,8 @@
       "size": "2.6MB",
       "training_samples": 5000,
       "dataset_url": "http://ai.stanford.edu/~amaas/data/sentiment/",
-      "license": "Research use only"
+      "license": "Research use only",
+      "commercial_use": "no"
     },
     "imdb-sentiment-lsi": {
       "description": "Movie review sentiment using LSI (semantic similarity)",
@@ -71,7 +76,8 @@
       "size": "778KB",
       "training_samples": 700,
       "dataset_url": "http://ai.stanford.edu/~amaas/data/sentiment/",
-      "license": "Research use only"
+      "license": "Research use only",
+      "commercial_use": "no"
     },
     "imdb-sentiment-knn": {
       "description": "Movie review sentiment using kNN (interpretable neighbors)",
@@ -83,7 +89,8 @@
       "size": "487KB",
       "training_samples": 200,
       "dataset_url": "http://ai.stanford.edu/~amaas/data/sentiment/",
-      "license": "Research use only"
+      "license": "Research use only",
+      "commercial_use": "no"
     },
     "ag-news": {
       "description": "News topic classification (World, Sports, Business, Sci/Tech)",
@@ -95,7 +102,8 @@
       "size": "1.5MB",
       "training_samples": 120000,
       "dataset_url": "https://github.com/mhjabreel/CharCnn_Keras/tree/master/data/ag_news_csv",
-      "license": "Academic use"
+      "license": "Academic use",
+      "commercial_use": "no"
     },
     "emotion-detection": {
       "description": "Emotion classification (joy, love, sadness, anger, fear, surprise, neutral)",
@@ -107,7 +115,8 @@
       "size": "491KB",
       "training_samples": 43410,
       "dataset_url": "https://github.com/google-research/google-research/tree/master/goemotions",
-      "license": "Apache 2.0"
+      "license": "Apache 2.0",
+      "commercial_use": "unverified"
     },
     "toxic-comments": {
       "description": "Toxic/offensive content detection",
@@ -119,7 +128,8 @@
       "size": "260KB",
       "training_samples": 8310,
       "dataset_url": "https://github.com/t-davidson/hate-speech-and-offensive-language",
-      "license": "MIT"
+      "license": "MIT",
+      "commercial_use": "unverified"
     },
     "sms-spam-filter-lr": {
       "description": "SMS spam detection using Logistic Regression",
@@ -131,7 +141,8 @@
       "size": "217KB",
       "training_samples": 1000,
       "dataset_url": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
-      "license": "CC BY 4.0"
+      "license": "CC BY 4.0",
+      "commercial_use": "yes"
     },
     "bbc-news-lr": {
       "description": "News topic classification using Logistic Regression",
@@ -143,7 +154,8 @@
       "size": "1.4MB",
       "training_samples": 250,
       "dataset_url": "http://mlg.ucd.ie/datasets/bbc.html",
-      "license": "Research use only"
+      "license": "Research use only",
+      "commercial_use": "no"
     },
     "ag-news-lr": {
       "description": "News topic classification using Logistic Regression",
@@ -155,7 +167,8 @@
       "size": "683KB",
       "training_samples": 800,
       "dataset_url": "https://github.com/mhjabreel/CharCnn_Keras/tree/master/data/ag_news_csv",
-      "license": "Academic use"
+      "license": "Academic use",
+      "commercial_use": "no"
     },
     "emotion-detection-lr": {
       "description": "Emotion classification using Logistic Regression",
@@ -167,7 +180,8 @@
       "size": "604KB",
       "training_samples": 1400,
       "dataset_url": "https://github.com/google-research/google-research/tree/master/goemotions",
-      "license": "Apache 2.0"
+      "license": "Apache 2.0",
+      "commercial_use": "unverified"
     },
     "toxic-comments-lr": {
       "description": "Toxic/offensive content detection using Logistic Regression",
@@ -179,7 +193,8 @@
       "size": "205KB",
       "training_samples": 600,
       "dataset_url": "https://github.com/t-davidson/hate-speech-and-offensive-language",
-      "license": "MIT"
+      "license": "MIT",
+      "commercial_use": "unverified"
     }
   }
 }
